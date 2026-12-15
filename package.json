@@ -1,0 +1,62 @@
+{
+  "name": "dsh-usage-info",
+  "version": "0.1.0",
+  "private": true,
+  "description": "原生融入 DSH 的用量与余额助手：按真实会话 usage 统计 token 与估算成本，提供余额卡片、跟随余额的预算、峰谷倒计时、操作行内的本轮消耗、完成提示音与 CSV/JSON 导出。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "usage",
+    "cost",
+    "balance",
+    "budget",
+    "peak-pricing"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/withsakana/dsh-usage-info.git"
+  },
+  "homepage": "https://github.com/withsakana/dsh-usage-info#readme",
+  "bugs": {
+    "url": "https://github.com/withsakana/dsh-usage-info/issues"
+  },
+  "type": "module",
+  "main": "index.js",
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "assets",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-chat",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  },
+  "license": "MIT"
+}

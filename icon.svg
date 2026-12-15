@@ -1,0 +1,20 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="用量信息">
+  <defs>
+    <linearGradient id="dui-usage-face" x1="8" y1="6" x2="29" y2="25" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#91E1FF"/>
+      <stop offset="1" stop-color="#4E96F6"/>
+    </linearGradient>
+    <linearGradient id="dui-usage-edge" x1="18" y1="9" x2="19" y2="31" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#54A7FC"/>
+      <stop offset="1" stop-color="#2F58C7"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <path d="M7.4 21.4C7.4 23.75 12.17 25.65 18 25.65C23.83 25.65 28.6 23.75 28.6 21.4V26.6C28.6 28.95 23.83 30.85 18 30.85C12.17 30.85 7.4 28.95 7.4 26.6Z" fill="url(#dui-usage-edge)"/>
+    <ellipse cx="18" cy="21.4" rx="10.6" ry="4.25" fill="url(#dui-usage-face)"/>
+    <path d="M7.4 15.8C7.4 18.15 12.17 20.05 18 20.05C23.83 20.05 28.6 18.15 28.6 15.8V21C28.6 23.35 23.83 25.25 18 25.25C12.17 25.25 7.4 23.35 7.4 21Z" fill="url(#dui-usage-edge)"/>
+    <ellipse cx="18" cy="15.8" rx="10.6" ry="4.25" fill="url(#dui-usage-face)"/>
+    <path d="M7.4 10.2C7.4 12.55 12.17 14.45 18 14.45C23.83 14.45 28.6 12.55 28.6 10.2V15.4C28.6 17.75 23.83 19.65 18 19.65C12.17 19.65 7.4 17.75 7.4 15.4Z" fill="url(#dui-usage-edge)"/>
+    <ellipse cx="18" cy="10.2" rx="10.6" ry="4.25" fill="url(#dui-usage-face)"/>
+  </g>
+</svg>

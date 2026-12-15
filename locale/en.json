@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Usage info",
+    "description": "A native-feeling usage and balance companion for DSH: real session usage and cost estimates, a balance card with a budget that follows the balance, peak/valley countdown, inline per-turn cost in the chat actions row, completion sound, and CSV/JSON export. Costs are estimates from configurable rates, not an official invoice."
+  }
+}
